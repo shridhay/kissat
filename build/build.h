@@ -1,0 +1,5 @@
+#define VERSION "4.0.5"
+#define COMPILER "Apple clang version 21.0.0 (clang-2100.3.34.2) -W -Wall -O3 -DNDEBUG"
+#define ID "33c079a734580d31b0b11ed1552e7579b00ffe95"
+#define BUILD "Wed Dec 30 19:10:53 EST 2026 Darwin Hridhays-MBP 25.6.0 arm64"
+#define DIR "/Users/shridhay/kissat/build"
