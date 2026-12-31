@@ -1,0 +1,11 @@
+{
+	"description": "A minimal D application.",
+	"license": "proprietary",
+	"authors": [
+		"Hridhay Suresh"
+	],
+	"name": "kissat",
+    "sourceFiles": ["source/kissat.c"],
+    "dflags": ["-P=-I$PACKAGE_DIR/source"],
+    "lflags": ["$PACKAGE_DIR/build/libkissat.a"]
+}
